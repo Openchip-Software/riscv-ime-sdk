@@ -10,6 +10,6 @@ target "toolchain-pins" {
     BINUTILS_GDB_REPO    = "https://github.com/Openchip-Software/riscv-ime-binutils.git"
     BINUTILS_GDB_COMMIT  = "192b75e22637f25ecd0cc6c7d6cee81699effba6"
     GCC_REPO             = "https://github.com/Openchip-Software/riscv-ime-gcc.git"
-    GCC_COMMIT           = "ba4a0d0a3fd87d83f198f45bb93e83018f92f251"
+    GCC_COMMIT           = "695273d9b20bdf410333b24551e6900e7d5b2c87"
   }
 }

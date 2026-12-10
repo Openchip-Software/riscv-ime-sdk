@@ -6,6 +6,6 @@ target "qemu-pins" {
   args = {
     BASE_IMAGE           = "docker.io/library/ubuntu:26.04@sha256:f144425ff09be612d6d9ad965196e9cdc23dae1f42110a8a11a3e9a8198759f7"
     QEMU_REPO            = "https://github.com/Openchip-Software/riscv-ime-qemu.git"
-    QEMU_COMMIT          = "331da18d28de9fbdca004977d6bde7624df51854"
+    QEMU_COMMIT          = "15094b91d56645fb1db3d96b891fa989142922df"
   }
 }

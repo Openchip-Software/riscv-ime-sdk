@@ -6,6 +6,6 @@ target "sail-pins" {
   args = {
     BASE_IMAGE           = "docker.io/library/ubuntu:26.04@sha256:f144425ff09be612d6d9ad965196e9cdc23dae1f42110a8a11a3e9a8198759f7"
     SAIL_RISCV_REPO      = "https://github.com/Openchip-Software/sail-riscv.git"
-    SAIL_RISCV_COMMIT    = "bc8af5a495ad95c786d522b55421bf5a2444bb5d"
+    SAIL_RISCV_COMMIT    = "d9670eede1e8c69e0da4b120646b7ace02715f72"
   }
 }
